@@ -1,7 +1,7 @@
 {
   "slug": "phragmites-australis",
   "root_kind": "eco-intent",
-  "local_path": "C:\\github\\eco-intent\\phragmites-australis",
+  "local_path": "<workspace>\eco-intent\\phragmites-australis",
   "target_github_repo": "https://github.com/intenteco/phragmites-australis",
   "family_id": "flora_groundcover_herb",
   "batch_wave": "Wave 1 — IntentEco Groundcover & Catalog Taxa Completion",
