@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 543232,
-    "path": "\\\\?\\C:\\github\\eco-intent\\phragmites-australis\\dist\\phragmites-australis-pbr.10d",
+    "path": "phragmites-australis/dist/phragmites-australis-pbr.10d",
     "sha256": "69ec9d33faa552d7b63092a79354ee85a35ca5337ab330181b0913f973b42b3f"
   },
   "textures": {
     "asset_key": "outputs/phragmites-australis-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\phragmites-australis\\dist\\phragmites-australis.hmc",
+    "hmc_path": "phragmites-australis/dist/phragmites-australis.hmc",
     "hmc_sha256": "a6d13819c4f9e1161633772a024ba3a9659f1fe864fd4ff82413744a24e1e706",
     "requested": 0,
     "resident": 0
