@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 4.540669918060303,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 535744,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\phragmites-australis\\subd\\export\\phragmites-australis-pbr.10d",
-    "sha256": "de492fa2270825f67746af5cd7313a3590a248341810bfe4ff3057c7c918b570"
+    "bytes": 543232,
+    "path": "\\\\?\\C:\\github\\eco-intent\\phragmites-australis\\dist\\phragmites-australis-pbr.10d",
+    "sha256": "69ec9d33faa552d7b63092a79354ee85a35ca5337ab330181b0913f973b42b3f"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/phragmites-australis-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\phragmites-australis\\dist\\phragmites-australis.hmc",
+    "hmc_sha256": "a6d13819c4f9e1161633772a024ba3a9659f1fe864fd4ff82413744a24e1e706",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4823591,
+      "bytes": 688716,
       "camera_distance_applied": 4.540669918060303,
       "camera_distance_requested": 4.540669918060303,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "d668530985b3716a2146965d7d9e7835ea7d0eca88c389e3ad89fa2597672d12",
-      "width": 2048
+      "height": 768,
+      "sha256": "a8e50c998ec88470016778b5743258e53155ea31552bb80f06774676f8e396bf",
+      "width": 768
     },
     {
-      "bytes": 4810151,
+      "bytes": 686693,
       "camera_distance_applied": 4.540669918060303,
       "camera_distance_requested": 4.540669918060303,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "8d5ffbf08cf270b0dba7a06270bb4c00887ff161aa3a72c567761398c94df422",
-      "width": 2048
+      "height": 768,
+      "sha256": "e4553fd122ac5d6f965ea9a4f3fadef891fc223aab825b62d709f5aa1a4487d4",
+      "width": 768
     },
     {
-      "bytes": 4797844,
+      "bytes": 684219,
       "camera_distance_applied": 4.540669918060303,
       "camera_distance_requested": 4.540669918060303,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "efd5dd73e36eb847d56c6834693043aa3be376829d3124d2cc818aea7b98cf9c",
-      "width": 2048
+      "height": 768,
+      "sha256": "19a7b47ebf8d4d7863f237065a27692635aecdbc91121be017fa0ef3cb15dbcb",
+      "width": 768
     }
   ]
 }
